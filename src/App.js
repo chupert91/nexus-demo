@@ -126,7 +126,6 @@ export default function App() {
                       padding: collapsed ? "10px 0" : "9px 16px",
                       justifyContent: collapsed ? "center" : "flex-start",
                       background: isActive ? S.active : "transparent",
-                      borderLeft: isActive ? `2px solid ${S.primary}` : "2px solid transparent",
                       border: "none",
                       borderLeft: isActive ? `2px solid ${S.primary}` : "2px solid transparent",
                       cursor: "pointer",

@@ -88,7 +88,6 @@ const styles = {
     fontSize: "11px",
     fontWeight: active ? "700" : "500",
     color: active ? theme.primary : theme.textDim,
-    borderBottom: active ? `2px solid ${theme.primary}` : "2px solid transparent",
     cursor: "pointer",
     letterSpacing: "0.08em",
     textTransform: "uppercase",
@@ -477,7 +476,7 @@ const vdaGroups = {
   },
 };
 
-export default function App() {
+export default function ArchDiagram() {
   const [activeTab, setActiveTab] = useState("pipeline");
   const [activeNode, setActiveNode] = useState(null);
   const [isolationView, setIsolationView] = useState("problem");

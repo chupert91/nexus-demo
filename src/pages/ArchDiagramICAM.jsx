@@ -65,7 +65,6 @@ const s = {
     fontSize: "11px",
     fontWeight: active ? "700" : "500",
     color: active ? (color || theme.primary) : theme.textDim,
-    borderBottom: active ? `2px solid ${color || theme.primary}` : "2px solid transparent",
     cursor: "pointer", letterSpacing: "0.08em", textTransform: "uppercase",
     background: "none", border: "none",
     borderBottom: active ? `2px solid ${color || theme.primary}` : "2px solid transparent",
@@ -331,7 +330,7 @@ const vdaGroupsData = {
   ],
 };
 
-export default function App() {
+export default function ArchDiagramICAM() {
   const [activeTab, setActiveTab] = useState("pipeline");
   const [activeNode, setActiveNode] = useState(null);
   const [isolationView, setIsolationView] = useState("solution");

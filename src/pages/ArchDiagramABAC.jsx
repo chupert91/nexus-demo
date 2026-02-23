@@ -67,15 +67,6 @@ const SectionLabel = ({children, right}) => (
   </div>
 );
 
-const Tag = ({color=C.primary, children}) => (
-  <span style={{
-    display:"inline-block", background:alpha(color,0.1),
-    border:`1px solid ${alpha(color,0.28)}`, color:alpha(color,0.9),
-    borderRadius:"2px", padding:"1px 6px",
-    fontSize:"9.6px", fontWeight:"700", letterSpacing:"0.12em",
-    marginRight:"5px", marginBottom:"4px",
-  }}>{children}</span>
-);
 
 /* ─── ABAC COMPONENT DATA ─────────────────────────────────── */
 const abacComponents = [
@@ -276,7 +267,7 @@ function YamlBlock({lines}) {
   );
 }
 
-export default function App() {
+export default function ArchDiagramABAC() {
   const [tab, setTab] = useState("pipeline");
   const [abacSub, setAbacSub] = useState("architecture");
   const [activeComp, setActiveComp] = useState("pip");
